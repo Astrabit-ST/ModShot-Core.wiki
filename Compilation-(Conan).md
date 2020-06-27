@@ -39,7 +39,7 @@ This method is not recommended. You mostly have to install deps manually, and it
 * Chocolatey (Not chocohex, chocolatey)
 * Patience
 
-This is just what worked for me. I recommend doing this on a fresh windows VM to avoid complications. I would recommend using Hyper V, or Virtualbox.
+This is just what worked for me. It is recommended to do this on a fresh windows VM to avoid complications. I personally would recommend using Hyper V, or Virtualbox.
 
 Okay, not that you have all those dependencies installed and added to the path, let's get compiling. (Recommended to do this in PowerShell.)
 First, add the Conan remotes.
