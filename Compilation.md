@@ -22,7 +22,9 @@ This method is not recommended. You mostly have to install deps manually, and it
 * C++ ATL for latest v142 build tools (x86 & x64)
 * Windows 10 SDK (10.0.18362.0)
 * Windows Universal C Runtime
+
 **Other dependencies**
+
 * OpenAL
 * Git
 * Ruby
