@@ -6,7 +6,7 @@ This project is currently very bare-bones, please be patient. I will get around 
 
 **Usage**
 
-![modshot-image](https://imgur.com/a/9ZgYmdx)
+![](https://nowaffles.com/wp-content/uploads/2020/06/made-with-modshot.png)
 
 Please add this image to the start of your mod. (Similar to the Felix image, or instructions.)
 
