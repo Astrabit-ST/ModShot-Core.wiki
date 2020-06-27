@@ -54,10 +54,11 @@ Next, navigate to your cloned directory. Rename it to mkxp-oneshot.
 
 Now create the builds directory.
 
-`cd mkxp-oneshot
+`cd mkxp-oneshot`
 
-mkdir build
+`mkdir build`
 
-cd build
+`cd build`
 
-conan install .. --build=missing`
+Great! Now that that's done, let's install the other hundreds of deps.
+`conan install .. --build=missing`
