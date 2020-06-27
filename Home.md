@@ -8,6 +8,6 @@ This project is currently very bare-bones, please be patient. I will get around 
 
 ![](https://nowaffles.com/wp-content/uploads/2020/06/made-with-modshot.png)
 
-Please add this image to the start of your mod. (Similar to the Felix image, or instructions.)
+Please add this image (or something like it) to the start of your mod. (Similar to the Felix image, or instructions.)
 
 This is just so we are properly credited.
