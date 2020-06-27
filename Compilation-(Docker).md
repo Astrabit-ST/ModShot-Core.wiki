@@ -1,5 +1,7 @@
 ## Building using Docker on Linux
 
+This is probably one of the easiest methods and is recommended.
+
 A `Dockerfile-linux` is attached that handles all the dependencies and allows you to build ModShot for Linux. You should already have Docker installed using your favorite package manager on Linux or [here](https://docs.docker.com/docker-for-windows/install/) on Windows.
 
 ### Building the image
