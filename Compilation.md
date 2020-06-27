@@ -41,12 +41,19 @@ This is just what worked for me. I recommend doing this on a fresh windows VM to
 
 Okay, not that you have all those dependencies installed and added to the path, let's get compiling. (Recommended to do this in PowerShell.)
 First, add the Conan remotes.
+
 `conan remote add eliza "https://api.bintray.com/conan/eliza/conan"`
+
 `conan remote add bincrafters "https://api.bintray.com/conan/bincrafters/public-conan"`
+
 Next, navigate to your cloned directory. Rename it to mkxp-oneshot.
+
 `cd C:/Documents/Github`
+
 `ren Modshot-Core mkxp-oneshot`
+
 Now create the builds directory.
+
 `cd mkxp-oneshot
 mkdir build
 cd build
