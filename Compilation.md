@@ -60,5 +60,12 @@ Now create the builds directory.
 
 `cd build`
 
-Great! Now that that's done, let's install the other hundreds of deps.
+Great! Now that that's done, let's install the other hundreds of reps. **WARNING THIS TAKES AN INCREDIBLY LONG TIME.**
+
 `conan install .. --build=missing`
+
+Assuming you ran into no errors, you will never need to run that command again hopefully! Now we are ready to build the project with
+
+`conan build ..`
+
+Now you have compiled oneshot with the most overly complicated method.
