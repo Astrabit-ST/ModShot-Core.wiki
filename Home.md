@@ -6,7 +6,7 @@ This project is currently very bare-bones, please be patient. I will get around 
 
 **Usage**
 
-![](https://imgur.com/a/9ZgYmdx)
+![modshot-image](https://imgur.com/a/9ZgYmdx)
 
 Please add this image to the start of your mod. (Similar to the Felix image, or instructions.)
 
