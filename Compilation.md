@@ -55,6 +55,9 @@ Next, navigate to your cloned directory. Rename it to mkxp-oneshot.
 Now create the builds directory.
 
 `cd mkxp-oneshot
+
 mkdir build
+
 cd build
+
 conan install .. --build=missing`
