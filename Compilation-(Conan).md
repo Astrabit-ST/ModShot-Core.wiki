@@ -1,5 +1,3 @@
-There are 3 main ways of compilation. 
-
 ## Barebones with Conan
 
 This method is not recommended. You mostly have to install deps manually, and it needs a lot of storage space. Luckily, we've already patched conanfile.py so you won't have to worry about modifying it.
