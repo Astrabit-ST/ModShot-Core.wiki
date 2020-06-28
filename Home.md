@@ -6,7 +6,7 @@ This project is currently very bare-bones, please be patient. I will get around 
 
 **Usage**
 
-![Thanks to lionmeow for making this image!](https://nowaffles.com/wp-content/uploads/2020/06/banana_panda.png)
+![Thanks to lionmeow for making this image!](https://nowaffles.com/wp-content/uploads/2020/06/modshot.png)
 
 Thanks to lionmeow for making this image!
 
