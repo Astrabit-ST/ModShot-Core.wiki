@@ -60,7 +60,7 @@ Now create the builds directory.
 
 `cd build`
 
-Great! Now that that's done, let's install the other hundreds of reps. **WARNING THIS TAKES AN INCREDIBLY LONG TIME.**
+Great! Now that that's done, let's install the other hundreds of deps. **WARNING THIS TAKES AN INCREDIBLY LONG TIME.**
 
 `conan install .. --build=missing`
 
