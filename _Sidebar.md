@@ -1,1 +1,3 @@
-Getting started
+The sidebar
+
+- [[Getting started]]
