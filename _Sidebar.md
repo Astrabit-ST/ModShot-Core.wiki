@@ -1,4 +1,4 @@
 The sidebar
 
 - [[Home]]
- - [[Compilation-(Conan)]
+ - Compilation-(Conan)
