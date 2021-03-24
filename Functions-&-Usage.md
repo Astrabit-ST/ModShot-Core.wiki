@@ -4,7 +4,8 @@ Here's a list of features ModShot has added that you can invoke from Ruby.
 - `ModWindow.GetWindowPosition` returns an array of two elements indicating the X and Y coordinates of the window (`[0,0]` means the window is in the top left corner).
 - `ModWindow.SetWindowPosition(x,y)` sets the current window position.
   - **NOTE:** This behaves differently on Windows and Linux. On Windows, this will freeze the game for around a frame, essentially cutting your FPS by half if you call it continuously every frame. On Linux, this will return instantly, so if you want to smoothly move the window you have to call `sleep(0.02)` or equivalent to make sure you aren't setting the position many times in the same frame.
-- `ModWindow.SetTitle(title)` takes in a string and sets the window title to it.
+- `ModWindow.SetTitle(title)` takes in a string and sets the window title to it. 
+Note: You cannot use string substitution directly, you need to use eval to do so.
 - `ModWindow.SetIcon(path)` takes in a file path to an image, and changes the window icon to it. Be sure to use a relative path from the executable, and include the file extension.
 
 ## `Audio` module
@@ -46,7 +47,7 @@ Pancakes note: I assume this controls the opacity of tiles (or events?) when dis
 
 - The `./lib/ruby` directory is automatically added to `$LOAD_PATH`, and Modshot ships the ruby standard library as well. You can also "install" your own gems into this directory by copying them over. Make sure that if you have `require 'abc'` in your code, you have a `./lib/ruby/abc.rb` file with the game.
   - For details on how gems with a C extension would work, please contact rkevin for details.
-- The `./ssl` folder ships with the default CA certificates from Mozilla, allowing you to use TLS and HTTPS. Do not remote this folder unless you don't need TLS/HTTPS.
+- The `./ssl` folder ships with the default CA certificates from Mozilla, allowing you to use TLS and HTTPS. Do not remove this folder unless you don't need TLS/HTTPS.
 - ModShot supports [GameJolt integration](GameJolt-Integration.md) and [Discord Game SDK integration](Discord-Game-SDK-Integration.md) available separately. Please check their respective documentation for more details.
 - `Graphics.update` now no longer locks the Ruby GVL. This makes multithreading in Ruby more efficient.- You can merge `scripts/Interpreter_1.rb` and `scripts/Interpreter_7.rb` into your interpreter scripts to execute fibers inside your events asynchronously. [Fiber documentation](Fibers)
 
