@@ -7,3 +7,6 @@
     * [Usage](https://github.com/Astrabit-ST/ModShot-Core/wiki/Usage)
     * [Fibers](https://github.com/Astrabit-ST/ModShot-Core/wiki/Fibers)
     * [Audio Filters](https://github.com/Astrabit-ST/ModShot-Core/wiki/Audio-Filters)
+      * [Libraries]
+        * [Discord Game SDK integration](https://github.com/Astrabit-ST/ModShot-Core/wiki/Discord-Game-SDK-Integration)
+        * [GameJolt API integration](https://github.com/Astrabit-ST/ModShot-Core/wiki/GameJolt-Integration)
