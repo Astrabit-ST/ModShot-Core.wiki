@@ -34,8 +34,13 @@ The following APIs have been added:
 ## `Sprite` module
 
 - You can flip a sprite vertically by setting `sprite.vmirror = true`. You can get and set this attribute.
-- You can make a sprite wavy by using `sprite.wave_amp`, `sprite.wave_length`, `sprite.wave_speed`, and `sprite.wave_phase`. TODO: Write better documentation for this, but pancakes knows this better than I do.
-- TODO: document `sprite.bush_opacity`.
+Pancakes note: It works exactly like the mirror flag. There aren't all too many quirks with it.
+
+- You can make a sprite wavy by using `sprite.wave_amp`, `sprite.wave_length`, `sprite.wave_speed`, and `sprite.wave_phase`. 
+Pancakes note: As is waves can seriously lag the game especially when it applies to large amounts of sprites. I would HIGHLY recommend avoiding using it  when displaying in excess of 200 sprites. A lot of this lag does come from the large amount of sprites onscreen and not from the waves (especially if said sprites are mapped to events) so I would recommend trying to create "bundles" of sprites if possible. Speaking from personal experience, you want to avoid lots of sprites, very large bitmaps, and/or constantly swapping those bitmaps. For example in a reflection script that makes use of them, the game can chug a lot when visiting parts of the barrens or glen because of the sheer amount of events there. One way to combat this is to apply a filter to what reflections display to cut down (often significantly) the number of waving sprites showing. Culling can also help but not by much.
+
+- `sprite.bush_opacity`
+Pancakes note: I assume this controls the opacity of tiles (or events?) when displaying behind a "bush" tile. Bush tiles are just tiles that have the top half transparent, as far as I can tell.
 
 ## Other ruby related changes
 
@@ -43,5 +48,5 @@ The following APIs have been added:
   - For details on how gems with a C extension would work, please contact rkevin for details.
 - The `./ssl` folder ships with the default CA certificates from Mozilla, allowing you to use TLS and HTTPS. Do not remote this folder unless you don't need TLS/HTTPS.
 - ModShot supports [GameJolt integration](GameJolt-Integration.md) and [Discord Game SDK integration](Discord-Game-SDK-Integration.md) available separately. Please check their respective documentation for more details.
-- `Graphics.update` now no longer locks the Ruby GVL. This makes multithreading in Ruby more efficient.- You can merge `scripts/Interpreter_1.rb` and `scripts/Interpreter_7.rb` into your interpreter scripts to execute fibers inside your events asynchronously. TODO: more documentation on this.
+- `Graphics.update` now no longer locks the Ruby GVL. This makes multithreading in Ruby more efficient.- You can merge `scripts/Interpreter_1.rb` and `scripts/Interpreter_7.rb` into your interpreter scripts to execute fibers inside your events asynchronously. [Fiber documentation](Fibers.md)
 
