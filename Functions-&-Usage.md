@@ -48,5 +48,5 @@ Pancakes note: I assume this controls the opacity of tiles (or events?) when dis
   - For details on how gems with a C extension would work, please contact rkevin for details.
 - The `./ssl` folder ships with the default CA certificates from Mozilla, allowing you to use TLS and HTTPS. Do not remote this folder unless you don't need TLS/HTTPS.
 - ModShot supports [GameJolt integration](GameJolt-Integration.md) and [Discord Game SDK integration](Discord-Game-SDK-Integration.md) available separately. Please check their respective documentation for more details.
-- `Graphics.update` now no longer locks the Ruby GVL. This makes multithreading in Ruby more efficient.- You can merge `scripts/Interpreter_1.rb` and `scripts/Interpreter_7.rb` into your interpreter scripts to execute fibers inside your events asynchronously. [Fiber documentation](Fibers.md)
+- `Graphics.update` now no longer locks the Ruby GVL. This makes multithreading in Ruby more efficient.- You can merge `scripts/Interpreter_1.rb` and `scripts/Interpreter_7.rb` into your interpreter scripts to execute fibers inside your events asynchronously. [Fiber documentation](Fibers)
 
