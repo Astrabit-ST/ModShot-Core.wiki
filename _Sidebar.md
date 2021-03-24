@@ -1,5 +1,5 @@
   * [Home](https://github.com/Astrabit-ST/ModShot-Core/wiki/Home)
-  * Compilation
+  * [Compilation](https://github.com/Astrabit-ST/ModShot-Core/wiki/Compilation-(General))
     * [Compilation (Conan)](https://github.com/Astrabit-ST/ModShot-Core/wiki/Compilation-(Conan))
     * [Compilation (Docker)](https://github.com/Astrabit-ST/ModShot-Core/wiki/Compilation-(Docker))
     * [Compilation (make-oneshot.sh)](https://github.com/Astrabit-ST/ModShot-Core/wiki/Compilation-(make-oneshot.sh))
